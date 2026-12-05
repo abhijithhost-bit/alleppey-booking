@@ -97,6 +97,12 @@ function cleanWpHtml(html: string): string {
     }
   );
 
+  // Ensure inline blog images lazy-load and decode asynchronously
+  cleaned = cleaned.replace(
+    /<(img)\b(?![^>]*\bloading=)/gi,
+    '<$1 loading="lazy" decoding="async"'
+  );
+
   return cleaned;
 }
 

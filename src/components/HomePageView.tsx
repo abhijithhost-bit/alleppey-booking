@@ -104,17 +104,17 @@ const homeSchemas = [
       },
       {
         "@type": "ImageObject",
-        "contentUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/IMG-20251221-WA0043.jpg",
+        "contentUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/IMG-20251221-WA0043.webp",
         "name": "Private Alleppey Houseboat",
         "description": "Traditional Kerala private houseboat cruising the calm backwaters of Alleppey.",
-        "thumbnailUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/IMG-20251221-WA0043.jpg"
+        "thumbnailUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/IMG-20251221-WA0043.webp"
       },
       {
         "@type": "ImageObject",
-        "contentUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-04-23-at-10.32.04-PM-5-1.jpeg",
+        "contentUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-04-23-at-10.32.04-PM-5-1.webp",
         "name": "Luxury Houseboat at Night",
         "description": "Luxury Alleppey houseboat illuminated at dusk on Vembanad Lake.",
-        "thumbnailUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-04-23-at-10.32.04-PM-5-1.jpeg"
+        "thumbnailUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-04-23-at-10.32.04-PM-5-1.webp"
       },
       {
         "@type": "ImageObject",
@@ -530,7 +530,7 @@ export default function HomePageView() {
             
             <div className="relative w-full aspect-[4/3]">
               <Image
-                src="/wp-content/uploads/2026/06/IMG-20230703-WA0000.jpg"
+                src="/wp-content/uploads/2026/06/IMG-20230703-WA0000.webp"
                 alt="Couple kayaking in the green backwaters"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
@@ -609,7 +609,7 @@ export default function HomePageView() {
       <meta itemProp="name" content="Traditional Kerala Lunch" />
       <meta itemProp="description" content="Tourists enjoying a traditional Kerala lunch at an Alleppey backwater restaurant." />
       <link itemProp="contentUrl" href="/wp-content/uploads/2026/06/WhatsApp-Image-2026-04-11-at-2.46.27-PM-1.webp" />
-      <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-04-11-at-2.46.27-PM-1.webp" alt="Tourists enjoying a traditional Kerala lunch on an Alleppey backwater tour" title="Traditional Kerala Lunch" width={800} height={600} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" priority />
+      <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-04-11-at-2.46.27-PM-1.webp" alt="Tourists enjoying a traditional Kerala lunch on an Alleppey backwater tour" title="Traditional Kerala Lunch" width={800} height={600} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
       <div className="gal-overlay" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
       </div>
@@ -619,7 +619,7 @@ export default function HomePageView() {
       <meta itemProp="name" content="Authentic Kerala Meals" />
       <meta itemProp="description" content="Close-up of a traditional Kerala meal served on a banana leaf during a houseboat cruise." />
       <link itemProp="contentUrl" href="/wp-content/uploads/2026/06/WhatsApp-Image-2026-04-11-at-2.46.28-PM-1.webp" />
-      <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-04-11-at-2.46.28-PM-1.webp" alt="Close-up of a traditional Kerala meal served on a banana leaf during a houseboat cruise" title="Authentic Kerala Meals" width={800} height={600} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" priority />
+      <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-04-11-at-2.46.28-PM-1.webp" alt="Close-up of a traditional Kerala meal served on a banana leaf during a houseboat cruise" title="Authentic Kerala Meals" width={800} height={600} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
       <div className="gal-overlay" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
       </div>
@@ -648,8 +648,8 @@ export default function HomePageView() {
     <figure className="gal-item" tabIndex={0} role="button" aria-label="View Traditional Houseboat image" onClick={(e) => handleOpenLightbox(e.currentTarget)}  itemProp="associatedMedia" itemScope itemType="https://schema.org/ImageObject">
       <meta itemProp="name" content="Private Alleppey Houseboat" />
       <meta itemProp="description" content="Traditional Kerala private houseboat cruising the calm backwaters of Alleppey." />
-      <link itemProp="contentUrl" href="/wp-content/uploads/2026/06/IMG-20251221-WA0043.jpg" />
-      <Image src="/wp-content/uploads/2026/06/IMG-20251221-WA0043.jpg" alt="Traditional Kerala private houseboat cruising the calm Alleppey backwaters" title="Traditional Houseboat" width={800} height={600} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
+      <link itemProp="contentUrl" href="/wp-content/uploads/2026/06/IMG-20251221-WA0043.webp" />
+      <Image src="/wp-content/uploads/2026/06/IMG-20251221-WA0043.webp" alt="Traditional Kerala private houseboat cruising the calm Alleppey backwaters" title="Traditional Houseboat" width={800} height={600} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
       <div className="gal-overlay" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
       </div>
@@ -658,8 +658,8 @@ export default function HomePageView() {
     <figure className="gal-item" tabIndex={0} role="button" aria-label="View Luxury Cruise at Dusk image" onClick={(e) => handleOpenLightbox(e.currentTarget)}  itemProp="associatedMedia" itemScope itemType="https://schema.org/ImageObject">
       <meta itemProp="name" content="Luxury Houseboat at Night" />
       <meta itemProp="description" content="Luxury Alleppey houseboat illuminated at dusk on Vembanad Lake." />
-      <link itemProp="contentUrl" href="/wp-content/uploads/2026/06/WhatsApp-Image-2026-04-23-at-10.32.04-PM-5-1.jpeg" />
-      <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-04-23-at-10.32.04-PM-5-1.jpeg" alt="Luxury Alleppey cruise boat illuminated at dusk on the backwaters" title="Luxury Cruise at Dusk" width={800} height={600} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
+      <link itemProp="contentUrl" href="/wp-content/uploads/2026/06/WhatsApp-Image-2026-04-23-at-10.32.04-PM-5-1.webp" />
+      <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-04-23-at-10.32.04-PM-5-1.webp" alt="Luxury Alleppey cruise boat illuminated at dusk on the backwaters" title="Luxury Cruise at Dusk" width={800} height={600} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
       <div className="gal-overlay" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
       </div>

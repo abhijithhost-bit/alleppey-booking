@@ -53,10 +53,10 @@ const schemas = [
         "image": [
           {
             "@type": "ImageObject",
-            "contentUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/IMG-20230703-WA0000.jpg",
+            "contentUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/IMG-20230703-WA0000.webp",
             "name": "Couple enjoying kayaking",
             "description": "Couple enjoying a guided kayaking in Alleppey backwater tour",
-            "thumbnailUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/IMG-20230703-WA0000.jpg"
+            "thumbnailUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/IMG-20230703-WA0000.webp"
           },
           {
             "@type": "ImageObject",
@@ -67,10 +67,10 @@ const schemas = [
           },
           {
             "@type": "ImageObject",
-            "contentUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.16.17-PM.jpeg",
+            "contentUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.16.17-PM.webp",
             "name": "Four friends kayaking",
             "description": "Four friends having fun kayaking in Alleppey",
-            "thumbnailUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.16.17-PM.jpeg"
+            "thumbnailUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.16.17-PM.webp"
           },
           {
             "@type": "ImageObject",
@@ -81,31 +81,31 @@ const schemas = [
           },
           {
             "@type": "ImageObject",
-            "contentUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.16.18-PM-1.jpeg",
+            "contentUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.16.18-PM-1.webp",
             "name": "Paddling through green canal",
             "description": "Two women paddling through a narrow green canal while kayaking in Alleppey",
-            "thumbnailUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.16.18-PM-1.jpeg"
+            "thumbnailUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.16.18-PM-1.webp"
           },
           {
             "@type": "ImageObject",
-            "contentUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.16.17-PM-1.jpeg",
+            "contentUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.16.17-PM-1.webp",
             "name": "Solo traveler kayaking",
             "description": "Solo traveler enjoying a peaceful afternoon kayaking in Alleppey",
-            "thumbnailUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.16.17-PM-1.jpeg"
+            "thumbnailUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.16.17-PM-1.webp"
           },
           {
             "@type": "ImageObject",
-            "contentUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.16.19-PM.jpeg",
+            "contentUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.16.19-PM.webp",
             "name": "Couple on open water",
             "description": "Cheerful couple out on the open water kayaking in Alleppey",
-            "thumbnailUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.16.19-PM.jpeg"
+            "thumbnailUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.16.19-PM.webp"
           },
           {
             "@type": "ImageObject",
-            "contentUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.18.02-PM-scaled.jpeg",
+            "contentUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.18.02-PM-scaled.webp",
             "name": "Playful kayaking moment",
             "description": "Enjoying a fun, playful moment kayaking in Alleppey",
-            "thumbnailUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.18.02-PM-scaled.jpeg"
+            "thumbnailUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.18.02-PM-scaled.webp"
           }
         ]
       },
@@ -382,15 +382,15 @@ export default function KayakingView() {
       </div>
       <div className="gal-grid">
         <figure className="gal-item" tabIndex={0} >
-          <Image src="/wp-content/uploads/2026/06/IMG-20230703-WA0000.jpg" width={800} height={600} alt="Couple enjoying a guided kayaking tour in Alleppey" title="Couple enjoying kayaking" sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" priority />
+          <Image src="/wp-content/uploads/2026/06/IMG-20230703-WA0000.webp" width={800} height={600} alt="Couple enjoying a guided kayaking tour in Alleppey" title="Couple enjoying kayaking" sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
           <div className="gal-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg></div>
         </figure>
         <figure className="gal-item" tabIndex={0} >
-          <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-04-11-at-2.46.34-PM-1-1.webp" width={800} height={600} alt="Group of friends kayaking the Kerala backwaters" title="Friends kayaking together" sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" priority />
+          <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-04-11-at-2.46.34-PM-1-1.webp" width={800} height={600} alt="Group of friends kayaking the Kerala backwaters" title="Friends kayaking together" sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
           <div className="gal-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg></div>
         </figure>
         <figure className="gal-item" tabIndex={0} >
-          <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.16.17-PM.jpeg" width={800} height={600} alt="Four friends paddling their kayaks in Alappuzha" title="Four friends kayaking" sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
+          <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.16.17-PM.webp" width={800} height={600} alt="Four friends paddling their kayaks in Alappuzha" title="Four friends kayaking" sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
           <div className="gal-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg></div>
         </figure>
         <figure className="gal-item" tabIndex={0} >
@@ -398,19 +398,19 @@ export default function KayakingView() {
           <div className="gal-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg></div>
         </figure>
         <figure className="gal-item" tabIndex={0} >
-          <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.16.18-PM-1.jpeg" width={800} height={600} alt="Paddling through a narrow green canal in Alleppey" title="Paddling through green canal" sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
+          <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.16.18-PM-1.webp" width={800} height={600} alt="Paddling through a narrow green canal in Alleppey" title="Paddling through green canal" sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
           <div className="gal-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg></div>
         </figure>
         <figure className="gal-item" tabIndex={0} >
-          <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.16.17-PM-1.jpeg" width={800} height={600} alt="Solo traveler enjoying kayaking in Alleppey" title="Solo traveler kayaking" sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
+          <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.16.17-PM-1.webp" width={800} height={600} alt="Solo traveler enjoying kayaking in Alleppey" title="Solo traveler kayaking" sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
           <div className="gal-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg></div>
         </figure>
         <figure className="gal-item" tabIndex={0} >
-          <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.16.19-PM.jpeg" width={800} height={600} alt="Couple on open water during a Kerala kayak tour" title="Couple on open water" sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
+          <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.16.19-PM.webp" width={800} height={600} alt="Couple on open water during a Kerala kayak tour" title="Couple on open water" sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
           <div className="gal-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg></div>
         </figure>
         <figure className="gal-item" tabIndex={0} >
-          <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.18.02-PM-scaled.jpeg" width={800} height={600} alt="Playful moment while kayaking the backwaters" title="Playful kayaking moment" sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
+          <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-1.18.02-PM-scaled.webp" width={800} height={600} alt="Playful moment while kayaking the backwaters" title="Playful kayaking moment" sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
           <div className="gal-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg></div>
         </figure>
       </div>

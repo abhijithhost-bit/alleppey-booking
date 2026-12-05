@@ -44,17 +44,17 @@ const faqSchema = {
 };
 
 const AB_IMAGES = [ 
-  "/wp-content/uploads/2026/07/WhatsApp-Image-2026-06-18-at-2.58.55-PM-scaled.jpeg",
-  "/wp-content/uploads/2026/07/WhatsApp-Image-2026-06-18-at-7.50.12-PM-3-scaled.jpeg",
-  "/wp-content/uploads/2026/07/WhatsApp-Image-2026-06-17-at-9.39.28-AM-1.jpeg",
-  "/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-14-at-6.02.35-PM.jpeg",
-  "/wp-content/uploads/2026/07/WhatsApp-Image-2026-06-14-at-12.29.10-PM-1.jpeg",
-  "/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-02-at-10.48.33-PM-1.jpeg",
-  "/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-01-at-3.22.31-PM-3-scaled.jpeg",
+  "/wp-content/uploads/2026/07/WhatsApp-Image-2026-06-18-at-2.58.55-PM-scaled.webp",
+  "/wp-content/uploads/2026/07/WhatsApp-Image-2026-06-18-at-7.50.12-PM-3-scaled.webp",
+  "/wp-content/uploads/2026/07/WhatsApp-Image-2026-06-17-at-9.39.28-AM-1.webp",
+  "/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-14-at-6.02.35-PM.webp",
+  "/wp-content/uploads/2026/07/WhatsApp-Image-2026-06-14-at-12.29.10-PM-1.webp",
+  "/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-02-at-10.48.33-PM-1.webp",
+  "/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-01-at-3.22.31-PM-3-scaled.webp",
   "/wp-content/uploads/2026/06/WhatsApp-Image-2026-04-11-at-2.46.34-PM-3.webp",
-  "/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-11-at-9.49.28-AM.jpeg",
+  "/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-11-at-9.49.28-AM.webp",
   "/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-01-at-12.29.36-PM.webp",
-  "/wp-content/uploads/2026/07/WhatsApp-Image-2026-06-18-at-3.27.15-PM-2.jpeg"
+  "/wp-content/uploads/2026/07/WhatsApp-Image-2026-06-18-at-3.27.15-PM-2.webp"
 ];
 
 const AB_HOUSEBOATS = [ 

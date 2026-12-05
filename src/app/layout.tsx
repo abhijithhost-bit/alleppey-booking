@@ -94,7 +94,7 @@ export default function RootLayout({
     alternateName: "Alleppey Boat House Booking",
     url: siteConfig.url,
     logo: `${siteConfig.url}/wp-content/uploads/2026/06/Untitled-design-2-1.webp`,
-    image: `${siteConfig.url}/wp-content/uploads/2026/07/WhatsApp-Image-2026-06-18-at-2.58.55-PM-scaled.jpeg`,
+    image: `${siteConfig.url}/wp-content/uploads/2026/07/WhatsApp-Image-2026-06-18-at-2.58.55-PM-scaled.webp`,
     description:
       "Official booking service for verified private houseboats, sharing boathouses, Shikara rides, kayaking, and speedboat tours in Alleppey backwaters, Kerala.",
     telephone: "+91-7012761588",

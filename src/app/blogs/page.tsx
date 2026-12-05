@@ -58,7 +58,6 @@ export default function BlogsPage() {
                   src={b.image}
                   alt={b.title || "Alleppey Backwaters Travel Guide"}
                   fill
-                  loading="eager"
                   className="bl-card-img object-cover"
                   sizes="(max-width: 768px) 100vw, (max-width: 900px) 50vw, 33vw"
                   unoptimized

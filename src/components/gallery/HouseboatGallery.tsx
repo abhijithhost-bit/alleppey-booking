@@ -41,7 +41,7 @@ export default function HouseboatGallery({
   return (
     <>
       <section className="ab-sh-gallery-container w-full mb-6">
-        {/* Main Image Viewport — renders all gallery images stacked for 0ms instant switching */}
+        {/* Main Image Viewport — renders only active image for fast initial load */}
         <div
           className="ab-sh-main-image-wrap relative rounded-2xl overflow-hidden bg-slate-900 shadow-md group cursor-pointer aspect-[16/10] sm:aspect-[16/9]"
           onClick={() => setIsLightboxOpen(true)}
@@ -55,23 +55,16 @@ export default function HouseboatGallery({
             }
           }}
         >
-          {galleryList.map((img, idx) => {
-            const isSelected = img.src === selectedImg;
-            return (
-              <Image
-                key={img.src}
-                src={img.src}
-                alt={img.alt || title}
-                title={img.title || title}
-                fill
-                priority={idx === 0}
-                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 800px"
-                className={`object-cover transition-opacity duration-150 ${
-                  isSelected ? "opacity-100 z-10" : "opacity-0 z-0 pointer-events-none"
-                }`}
-              />
-            );
-          })}
+          <Image
+            key={currentItem.src}
+            src={currentItem.src}
+            alt={currentItem.alt || title}
+            title={currentItem.title || title}
+            fill
+            priority
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 800px"
+            className="object-cover transition-opacity duration-150"
+          />
         </div>
 
         {/* Thumbnails Carousel */}

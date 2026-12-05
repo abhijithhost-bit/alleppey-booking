@@ -33,10 +33,10 @@ const schemas = [
       },
       {
         "@type": "ImageObject",
-        "contentUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-9.27.29-PM-1-scaled.jpeg",
+        "contentUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-9.27.29-PM-1-scaled.webp",
         "name": "Couple speed boat ride",
         "description": "Happy couple wearing life jackets enjoying a ride on a speed boat in Alleppey backwaters",
-        "thumbnailUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-9.27.29-PM-1-scaled.jpeg"
+        "thumbnailUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-9.27.29-PM-1-scaled.webp"
       },
       {
         "@type": "ImageObject",
@@ -47,10 +47,10 @@ const schemas = [
       },
       {
         "@type": "ImageObject",
-        "contentUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-9.24.32-PM-3-scaled.jpeg",
+        "contentUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-9.24.32-PM-3-scaled.webp",
         "name": "Family enjoying speed boat",
         "description": "Smiling family having fun on a speed boat in Alleppey",
-        "thumbnailUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-9.24.32-PM-3-scaled.jpeg"
+        "thumbnailUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-9.24.32-PM-3-scaled.webp"
       },
       {
         "@type": "ImageObject",
@@ -61,10 +61,10 @@ const schemas = [
       },
       {
         "@type": "ImageObject",
-        "contentUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-9.27.29-PM.jpeg",
+        "contentUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-9.27.29-PM.webp",
         "name": "Couples speed boat trip",
         "description": "Friends and couples having fun on a speed boat in Alleppey",
-        "thumbnailUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-9.27.29-PM.jpeg"
+        "thumbnailUrl": "https://alleppeybooking.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-9.27.29-PM.webp"
       },
       {
         "@type": "ImageObject",
@@ -436,7 +436,7 @@ export default function SpeedBoatView() {
       <meta itemProp="name" content="Group speed boat fun" />
       <meta itemProp="description" content="Group of family and friends wearing life jackets having fun on our 10 minutes package during sunset speed boat in alleppey" />
       <link itemProp="contentUrl" href="/wp-content/uploads/2026/06/WhatsApp-Image-2026-04-11-at-2.46.31-PM-1.webp" />
-      <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-04-11-at-2.46.31-PM-1.webp" alt="Group of family and friends wearing life jackets having fun on our 10 minutes package during sunset speed boat in alleppey" title="Group speed boat fun" width={800} height={600} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" priority />
+      <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-04-11-at-2.46.31-PM-1.webp" alt="Group of family and friends wearing life jackets having fun on our 10 minutes package during sunset speed boat in alleppey" title="Group speed boat fun" width={800} height={600} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
       <div className="gal-overlay" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
       </div>
@@ -447,7 +447,7 @@ export default function SpeedBoatView() {
       <meta itemProp="name" content="Sunset family speed boat ride" />
       <meta itemProp="description" content="Family enjoying a sunset speed boat in alleppey ride on the backwaters" />
       <link itemProp="contentUrl" href="/wp-content/uploads/2026/06/WhatsApp-Image-2026-04-11-at-2.46.32-PM-1.webp" />
-      <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-04-11-at-2.46.32-PM-1.webp" alt="Family enjoying a sunset speed boat in alleppey ride on the backwaters" title="Sunset family speed boat ride" width={800} height={600} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" priority />
+      <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-04-11-at-2.46.32-PM-1.webp" alt="Family enjoying a sunset speed boat in alleppey ride on the backwaters" title="Sunset family speed boat ride" width={800} height={600} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
       <div className="gal-overlay" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
       </div>
@@ -457,8 +457,8 @@ export default function SpeedBoatView() {
     <figure className="gal-item" tabIndex={0} role="button" aria-label="View Couple speed boat ride image"   itemProp="associatedMedia" itemScope itemType="https://schema.org/ImageObject">
       <meta itemProp="name" content="Couple speed boat ride" />
       <meta itemProp="description" content="Happy couple wearing life jackets enjoying a ride on a speed boat in Alleppey backwaters" />
-      <link itemProp="contentUrl" href="/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-9.27.29-PM-1-scaled.jpeg" />
-      <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-9.27.29-PM-1-scaled.jpeg" alt="Happy couple wearing life jackets enjoying a ride on a speed boat in Alleppey backwaters" title="Couple speed boat ride" width={800} height={600} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
+      <link itemProp="contentUrl" href="/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-9.27.29-PM-1-scaled.webp" />
+      <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-9.27.29-PM-1-scaled.webp" alt="Happy couple wearing life jackets enjoying a ride on a speed boat in Alleppey backwaters" title="Couple speed boat ride" width={800} height={600} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
       <div className="gal-overlay" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
       </div>
@@ -479,8 +479,8 @@ export default function SpeedBoatView() {
     <figure className="gal-item" tabIndex={0} role="button" aria-label="View Family enjoying speed boat image"   itemProp="associatedMedia" itemScope itemType="https://schema.org/ImageObject">
       <meta itemProp="name" content="Family enjoying speed boat" />
       <meta itemProp="description" content="Smiling family having fun on a speed boat in Alleppey" />
-      <link itemProp="contentUrl" href="/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-9.24.32-PM-3-scaled.jpeg" />
-      <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-9.24.32-PM-3-scaled.jpeg" alt="Smiling family having fun on a speed boat in Alleppey" title="Family enjoying speed boat" width={800} height={600} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
+      <link itemProp="contentUrl" href="/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-9.24.32-PM-3-scaled.webp" />
+      <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-9.24.32-PM-3-scaled.webp" alt="Smiling family having fun on a speed boat in Alleppey" title="Family enjoying speed boat" width={800} height={600} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
       <div className="gal-overlay" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
       </div>
@@ -501,8 +501,8 @@ export default function SpeedBoatView() {
     <figure className="gal-item" tabIndex={0} role="button" aria-label="View Couples speed boat trip image"   itemProp="associatedMedia" itemScope itemType="https://schema.org/ImageObject">
       <meta itemProp="name" content="Couples speed boat trip" />
       <meta itemProp="description" content="Friends and couples having fun on a speed boat in Alleppey" />
-      <link itemProp="contentUrl" href="/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-9.27.29-PM.jpeg" />
-      <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-9.27.29-PM.jpeg" alt="Friends and couples having fun on a speed boat in Alleppey" title="Couples speed boat trip" width={800} height={600} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
+      <link itemProp="contentUrl" href="/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-9.27.29-PM.webp" />
+      <Image src="/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-09-at-9.27.29-PM.webp" alt="Friends and couples having fun on a speed boat in Alleppey" title="Couples speed boat trip" width={800} height={600} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px" />
       <div className="gal-overlay" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
       </div>
