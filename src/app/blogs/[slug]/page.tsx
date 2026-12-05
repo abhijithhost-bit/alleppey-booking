@@ -251,6 +251,7 @@ export default async function SingleBlogPage({ params }: BlogPageProps) {
               priority
               className="object-cover"
               sizes="(max-width: 1280px) 100vw, 1280px"
+              unoptimized
             />
           </div>
         </header>
@@ -440,6 +441,7 @@ export default async function SingleBlogPage({ params }: BlogPageProps) {
                         fill
                         className="object-cover group-hover:scale-105 transition-transform duration-200"
                         sizes="64px"
+                        unoptimized
                       />
                     </div>
                     <div className="min-w-0 flex-1">
@@ -490,6 +492,7 @@ export default async function SingleBlogPage({ params }: BlogPageProps) {
                     fill
                     className="object-cover group-hover:scale-105 transition-transform duration-300"
                     sizes="(max-width: 768px) 100vw, 33vw"
+                    unoptimized
                   />
                 </div>
                 <div className="p-5 flex-1 flex flex-col justify-between">

@@ -61,6 +61,7 @@ export default function BlogsPage() {
                   loading="eager"
                   className="bl-card-img object-cover"
                   sizes="(max-width: 768px) 100vw, (max-width: 900px) 50vw, 33vw"
+                  unoptimized
                 />
               </div>
               <div className="bl-card-content">
