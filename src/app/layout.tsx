@@ -80,6 +80,9 @@ export const metadata: Metadata = {
   icons: {
     icon: "/favicon.ico",
   },
+  verification: {
+    google: "vwFRwDLvm8gKF77JQwyEStHelaOUlGcnoDp_LDYuK_g",
+  },
 };
 
 export default function RootLayout({
